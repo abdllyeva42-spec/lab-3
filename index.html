@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML və CSS Yeni Tapşırıqlar</title>
+    <style>
+        /* Səhifənin ümumi arxa fonu (Görüntülərdəki açıq boz rəng) */
+        body {
+            background-color: #e6e6e6;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Tapşırıqları vizual olaraq ayırmaq üçün başlıq stili */
+        .tapsiriq-basliq {
+            background-color: #333;
+            color: white;
+            padding: 10px;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-size: 16px;
+            border-radius: 4px;
+        }
+
+        /* ==========================================
+           TAPŞIRIQ 1: Card Başlıq Stilləri
+           ========================================== */
+        .card {
+            background-color: #66c2a5; /* Şəkildəki firuzəyi/yaşılı rəng */
+            color: #000000;
+            padding: 40px 20px;
+            border-radius: 15px; /* Kənarların yumşaldılması */
+            text-align: center; /* Mətni mərkəzə düzmək */
+            width: 80%;
+            max-width: 600px;
+            margin: 0 auto; /* Kartı ekranda ortalamaq */
+        }
+
+        .card h2 {
+            margin: 0 0 15px 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .card p {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        /* ==========================================
+           TAPŞIRIQ 2: Responsive Div Stilləri
+           ========================================== */
+        .responsive-div {
+            background-color: #82e0aa; /* Şəkildəki açıq yaşıl rəng */
+            color: #000000;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            border-radius: 6px;
+            
+            /* Responsivlik: Böyük ekranlarda max-width qədər, 
+               kiçik ekranlarda isə kənarlardan 20px məsafə saxlayaraq tam eni tutur */
+            width: calc(100% - 40px); 
+            max-width: 800px;
+            margin: 0 auto;
+            box-sizing: border-box;
+        }
+
+        /* ==========================================
+           TAPŞIRIQ 3: Navbar Menyu Stilləri
+           ========================================== */
+        .navbar {
+            background-color: #333333; /* Tünd boz/qara arxa fon */
+            overflow: hidden;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .navbar ul {
+            list-style-type: none; /* Nöqtələri silmək */
+            margin: 0;
+            padding: 0;
+            display: flex; /* Elementləri yan-yana düzmək */
+        }
+
+        .navbar li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 20px;
+            text-decoration: none; /* Alt cizgini silmək */
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        /* Menyunun üzərinə gələndə rəngin bir az dəyişməsi effekti */
+        .navbar li a:hover {
+            background-color: #444444;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tapsiriq-basliq">Tapşırıq 1: Card Nümunəsi</div>
+    
+    <div class="card">
+        <h2>Card Başlıq</h2>
+        <p>Bu card nümunəsidir.</p>
+    </div>
+
+
+    <div class="tapsiriq-basliq">Tapşırıq 2: Responsive Div</div>
+    
+    <div class="responsive-div">
+        Responsive Div
+    </div>
+
+
+    <div class="tapsiriq-basliq">Tapşırıq 3: Naviqasiya Menyusu (Navbar)</div>
+    
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Ev</a></li>
+            <li><a href="#">Haqqında</a></li>
+            <li><a href="#">Xidmətlər</a></li>
+            <li><a href="#">Əlaqə</a></li>
+        </ul>
+    </nav>
+
+</body>
+</html>
